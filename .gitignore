@@ -25,3 +25,5 @@ ehthumbs.db
 Icon?
 Thumbs.db
 *.swp
+config.bat
+node_modules
